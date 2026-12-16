@@ -88,13 +88,20 @@ describe('toRational', () => {
   it('accepts strings, integers, bigints and rationals', () => {
     assert.equal(show(toRational('1609.344')), '201168/125');
     assert.equal(show(toRational('5/9')), '5/9');
+    assert.equal(show(toRational('1e3')), '1000/1');
     assert.equal(show(toRational(12)), '12/1');
     assert.equal(show(toRational(7n)), '7/1');
     const r = rational(1n, 3n);
     assert.equal(toRational(r), r);
   });
 
+  it('accepts decimal fractions such as 1609.344/3600', () => {
+    assert.equal(show(toRational('1609.344/3600')), '1397/3125');
+  });
+
   it('throws on bad factors so mistakes in unit tables fail loudly', () => {
+    assert.throws(() => toRational('1/0'), TypeError);
+    assert.throws(() => toRational('1/2/3'), TypeError);
     assert.throws(() => toRational('abc'), TypeError);
     assert.throws(() => toRational(0.1), TypeError);
   });

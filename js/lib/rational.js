@@ -115,9 +115,12 @@ export function toRational(value) {
     if (!Number.isInteger(value)) throw new TypeError(`Use a string for non-integer ${value}`);
     return rational(BigInt(value));
   }
-  const parsed = parseNumber(String(value));
-  if (!parsed) throw new TypeError(`Not a number: ${value}`);
-  return parsed;
+  const text = String(value);
+  const parts = text.split('/');
+  const top = parseDecimal(parts[0].trim());
+  const bottom = parts.length === 2 ? parseDecimal(parts[1].trim()) : parts.length === 1 ? ONE : null;
+  if (!top || !bottom || bottom.n === 0n) throw new TypeError(`Not a number: ${value}`);
+  return div(top, bottom);
 }
 
 /** @param {Rational} a @param {Rational} b */
