@@ -143,7 +143,7 @@
 
         <div class="convert">
           <div class="side-box">
-            <label for="value" class="side-label">From</label>
+            <div class="side-head"><label for="value" class="side-label">From</label></div>
             <input type="text" id="value" class="value-input" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="value-problem">
             <label for="from" class="sr-only">From unit</label>
             <select id="from" class="unit-select"></select>
@@ -154,13 +154,13 @@
           </button>
 
           <div class="side-box">
-            <span class="side-label" id="result-label">To</span>
-            <div class="result-row">
-              <output class="result" id="result" for="value from to" aria-labelledby="result-label" aria-live="polite"></output>
+            <div class="side-head">
+              <span class="side-label" id="result-label">To</span>
               <button class="icon-btn copy-btn" type="button" id="copy" aria-label="Copy result" aria-keyshortcuts="Alt+C" title="Copy result (Alt+C)">
                 <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
               </button>
             </div>
+            <output class="result" id="result" for="value from to" aria-labelledby="result-label" aria-live="polite"></output>
             <label for="to" class="sr-only">To unit</label>
             <select id="to" class="unit-select"></select>
           </div>
