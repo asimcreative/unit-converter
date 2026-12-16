@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unit Converter: marla, kanal, tola, maund, length, weight and temperature</title>
+  <meta name="description" content="Free online unit converter with exact results: length, weight, temperature, area, volume, speed, data and time, plus Pakistani land units (marla, kanal, acre) and gold weights (tola, masha, ratti, maund). Works offline.">
+  <meta name="author" content="Muhammad Asim Saleem">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#030807" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <link rel="canonical" href="https://asimcreative.github.io/unit-converter/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Unit Converter by Asim Saleem">
+  <meta property="og:title" content="Unit Converter: marla, kanal, tola, maund and everyday units">
+  <meta property="og:description" content="Exact conversions for length, weight, temperature, area, volume, speed, data and time, with Pakistani land and gold units. Runs in your browser.">
+  <meta property="og:url" content="https://asimcreative.github.io/unit-converter/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Unit Converter: marla, kanal, tola, maund and everyday units">
+  <meta name="twitter:description" content="Exact conversions with Pakistani land units and gold weights. Works offline; nothing leaves your browser.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Unit Converter",
+    "url": "https://asimcreative.github.io/unit-converter/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PKR" },
+    "author": { "@type": "Person", "name": "Muhammad Asim Saleem", "url": "https://www.asimsaleem.dev" }
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply the saved or system theme before first paint to avoid a flash.
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('uc-theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" hidden>
+    <symbol id="i-logo" viewBox="0 0 24 24"><path d="M4 8h13l-3.5-3.5M20 16H7l3.5 3.5"/></symbol>
+    <symbol id="i-swap" viewBox="0 0 24 24"><path d="M7 4v16M7 4 3.5 7.5M7 4l3.5 3.5M17 20V4M17 20l-3.5-3.5M17 20l3.5-3.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11.5" height="11.5" rx="2.5"/><path d="M5.5 15H5a1.5 1.5 0 0 1-1.5-1.5V5A1.5 1.5 0 0 1 5 3.5h8.5A1.5 1.5 0 0 1 15 5v.5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.4-4.4"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13.4A8.5 8.5 0 1 1 10.6 3.5a6.6 6.6 0 0 0 9.9 9.9Z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9.5" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+    <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M3 3l18 18M8.5 16.4a5 5 0 0 1 7 0M5 12.9a10 10 0 0 1 5.2-2.7M19 12.9a10 10 0 0 0-2.4-1.7M2 9.4a15 15 0 0 1 4.3-2.8M22 9.4A15 15 0 0 0 11 5.6M12 20h.01"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12h.01"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3.5 6v14L9 18l6 2 5.5-2V4L15 6 9 4ZM9 4v14M15 6v14"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.5h.01"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#tool">Skip to the converter</a>
+
+  <noscript>
+    <div class="noscript-banner">This converter needs JavaScript. Everything runs locally in your browser; nothing is sent anywhere.</div>
+  </noscript>
+
+  <div class="file-banner" id="file-banner" hidden>
+    This page uses JavaScript modules, which browsers do not load from <code>file://</code>.
+    Run <code>npx serve .</code> in this folder and open the address it prints.
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./" aria-label="Unit Converter, home">
+        <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-logo"/></svg></span>
+        <span class="brand-name">Unit Converter <span>by Asim Saleem</span></span>
+      </a>
+      <div class="header-actions">
+        <a class="icon-btn" href="https://github.com/asimcreative/unit-converter" aria-label="Source code on GitHub">
+          <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+        </a>
+        <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme">
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Free and open source</p>
+      <h1 id="hero-title">Unit converter with <span class="accent">exact answers</span></h1>
+      <p class="lede">
+        Length, weight, temperature, area, volume, speed, data and time, plus the units people in Pakistan actually use:
+        marla, kanal, gaz and acre for land, tola, masha and ratti for gold, seer and maund for grain.
+      </p>
+      <ul class="chips" aria-label="Highlights">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg> Exact fractions, no rounding drift</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg> Pakistani land and gold units</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-wifi-off"/></svg> Works offline</li>
+      </ul>
+    </section>
+
+    <div class="wrap workspace">
+      <section class="panel tool" id="tool" aria-labelledby="tool-title" tabindex="-1">
+        <h2 id="tool-title" class="sr-only">Converter</h2>
+
+        <div class="search" id="search">
+          <label for="search-input" class="sr-only">Search units, or type a conversion such as 5 kg to lb</label>
+          <div class="search-field">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+            <input
+              type="text"
+              id="search-input"
+              role="combobox"
+              aria-autocomplete="list"
+              aria-expanded="false"
+              aria-controls="search-list"
+              aria-describedby="search-hint"
+              aria-keyshortcuts="/"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Search units, or type “5 kg to lb”">
+            <kbd class="search-key" aria-hidden="true">/</kbd>
+          </div>
+          <p class="sr-only" id="search-hint">Use the up and down arrows to choose a result and Enter to use it.</p>
+          <ul class="search-list" id="search-list" role="listbox" aria-label="Search results" hidden></ul>
+        </div>
+
+        <fieldset class="categories" id="categories">
+          <legend class="sr-only">Category</legend>
+        </fieldset>
+
+        <div class="convert">
+          <div class="side-box">
+            <label for="value" class="side-label">From</label>
+            <input type="text" id="value" class="value-input" inputmode="decimal" autocomplete="off" spellcheck="false" aria-describedby="value-problem">
+            <label for="from" class="sr-only">From unit</label>
+            <select id="from" class="unit-select"></select>
+          </div>
+
+          <button class="swap" type="button" id="swap" aria-label="Swap units" aria-keyshortcuts="Alt+S" title="Swap units (Alt+S)">
+            <svg class="icon" aria-hidden="true"><use href="#i-swap"/></svg>
+          </button>
+
+          <div class="side-box">
+            <span class="side-label" id="result-label">To</span>
+            <div class="result-row">
+              <output class="result" id="result" for="value from to" aria-labelledby="result-label" aria-live="polite"></output>
+              <button class="icon-btn copy-btn" type="button" id="copy" aria-label="Copy result" aria-keyshortcuts="Alt+C" title="Copy result (Alt+C)">
+                <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>
+              </button>
+            </div>
+            <label for="to" class="sr-only">To unit</label>
+            <select id="to" class="unit-select"></select>
+          </div>
+        </div>
+
+        <p class="problem" id="value-problem" role="alert" hidden></p>
+
+        <div class="summary">
+          <p class="sentence" id="sentence"></p>
+          <p class="formula" id="formula"></p>
+        </div>
+
+        <div class="marla" id="marla-box" hidden>
+          <div class="field">
+            <label for="marla">Marla size</label>
+            <select id="marla" aria-describedby="marla-detail"></select>
+          </div>
+          <div class="field" id="marla-custom-field" hidden>
+            <label for="marla-custom">Square feet per marla</label>
+            <input type="text" id="marla-custom" inputmode="decimal" autocomplete="off" placeholder="e.g. 270" aria-describedby="marla-custom-hint">
+            <p class="hint" id="marla-custom-hint">Between 100 and 1000 sq ft.</p>
+          </div>
+          <p class="hint marla-detail" id="marla-detail"></p>
+        </div>
+
+        <p class="note" id="category-note" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+          <span id="category-note-text"></span>
+        </p>
+
+        <div class="options">
+          <div class="field">
+            <label for="mode">Precision</label>
+            <select id="mode">
+              <option value="sig">Significant digits</option>
+              <option value="dp">Decimal places</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="digits">Digits</label>
+            <input type="number" id="digits" min="1" max="30" value="10" inputmode="numeric">
+          </div>
+          <label class="check"><input type="checkbox" id="group" checked> <span>Group thousands (1,234,567)</span></label>
+          <button class="btn btn-ghost btn-sm" type="button" id="share">
+            <svg class="icon" aria-hidden="true"><use href="#i-link"/></svg>Copy link to this conversion
+          </button>
+        </div>
+      </section>
+
+      <section class="panel all" aria-labelledby="all-title">
+        <div class="panel-title">
+          <h2 id="all-title">In every unit</h2>
+          <p class="panel-sub" id="all-sub"></p>
+        </div>
+        <div class="table-wrap">
+          <table class="all-table" id="all-table">
+            <thead><tr><th scope="col">Unit</th><th scope="col">Value</th><th scope="col"><span class="sr-only">Actions</span></th></tr></thead>
+            <tbody id="all-body"></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <div class="wrap info">
+      <section class="panel" aria-labelledby="land-title">
+        <h2 id="land-title">Marla, kanal and acre in Pakistan</h2>
+        <p>
+          A <strong>kanal is always 20 marla</strong>, but the size of a marla depends on where and when the land was laid out.
+          Pick the right one under <em>Marla size</em> in the Area category.
+        </p>
+        <div class="table-wrap">
+          <table class="ref">
+            <thead><tr><th scope="col">Marla</th><th scope="col">1 kanal</th><th scope="col">Where you see it</th></tr></thead>
+            <tbody>
+              <tr><td>272.25 sq ft (30.25 gaz)</td><td>5,445 sq ft</td><td>Revenue (patwari) records, rural Punjab, Islamabad and Rawalpindi. 8 kanal = 1 acre.</td></tr>
+              <tr><td>250 sq ft</td><td>5,000 sq ft</td><td>Some private housing societies.</td></tr>
+              <tr><td>225 sq ft (25 gaz)</td><td>4,500 sq ft</td><td>Lahore Development Authority and many Lahore schemes.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="panel-sub">
+          In Karachi and much of Sindh plots are quoted in square yards, called <strong>gaz</strong> (120, 240 or 500 gaz).
+          A <strong>murabba</strong> is 25 acres (killa), and 1 marla is 9 <strong>sarsai</strong>. Always confirm sizes with the
+          society, development authority or land record before you buy.
+        </p>
+      </section>
+
+      <section class="panel" aria-labelledby="gold-title">
+        <h2 id="gold-title">Tola, masha, ratti, seer and maund</h2>
+        <div class="table-wrap">
+          <table class="ref">
+            <thead><tr><th scope="col">Unit</th><th scope="col">Equals</th><th scope="col">Grams</th></tr></thead>
+            <tbody>
+              <tr><td>1 tola</td><td>12 masha = 96 ratti</td><td>11.6638038</td></tr>
+              <tr><td>1 masha</td><td>8 ratti</td><td>0.97198365</td></tr>
+              <tr><td>1 ratti</td><td></td><td>0.12149795625</td></tr>
+              <tr><td>1 seer</td><td>80 tola = 16 chatak</td><td>933.104304</td></tr>
+              <tr><td>1 maund (traditional)</td><td>40 seer</td><td>37,324.17216</td></tr>
+              <tr><td>1 maund (trade)</td><td>40 kg</td><td>40,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="panel-sub">
+          The tola here is the standard 180-grain tola used for gold rates in Pakistan. Wheat and other crop prices are quoted
+          per 40 kg maund.
+        </p>
+      </section>
+
+      <section class="panel" aria-labelledby="how-title">
+        <h2 id="how-title">How to use</h2>
+        <ol class="steps">
+          <li>Choose a category, type a value and pick the two units. The answer updates as you type.</li>
+          <li>Or search: type a unit name such as <code>kanal</code> or a whole question such as <code>10 tola to g</code> or <code>1 1/2 cups in ml</code>, then press <kbd>Enter</kbd>.</li>
+          <li><strong>=</strong> means the answer is exact; <strong>≈</strong> means it was rounded to your precision setting.</li>
+          <li>The table lists the value in every unit of the category. Press a unit name to make it the target.</li>
+        </ol>
+        <table class="keys">
+          <thead><tr><th scope="col">Keys</th><th scope="col">Action</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>/</kbd></td><td>Search units</td></tr>
+            <tr><td><kbd>Alt</kbd> + <kbd>S</kbd></td><td>Swap units</td></tr>
+            <tr><td><kbd>Alt</kbd> + <kbd>C</kbd></td><td>Copy the result</td></tr>
+            <tr><td><kbd>↑</kbd> <kbd>↓</kbd> <kbd>Enter</kbd> <kbd>Esc</kbd></td><td>Move through, use or close search results</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="panel faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">Questions</h2>
+        <details>
+          <summary>How many square feet are in 1 marla?</summary>
+          <p>272.25 sq ft with the traditional revenue marla, 250 sq ft in some housing societies and 225 sq ft in Lahore (LDA). Choose the size that matches your area.</p>
+        </details>
+        <details>
+          <summary>How many marla make 1 kanal, and kanal make 1 acre?</summary>
+          <p>1 kanal is 20 marla everywhere. 8 kanal make exactly 1 acre (43,560 sq ft) only with the 272.25 sq ft marla; with a 225 sq ft marla, 1 acre is 9.68 kanal.</p>
+        </details>
+        <details>
+          <summary>How many grams are in 1 tola of gold?</summary>
+          <p>11.6638038 grams. 10 tola is 116.638038 grams, and 1 troy ounce is exactly 8/3 of a tola (about 2.667 tola).</p>
+        </details>
+        <details>
+          <summary>Why does my 1 TB drive show 931 GB?</summary>
+          <p>Drive makers count 1 TB as 1,000,000,000,000 bytes. Windows divides by 1,024 three times and labels the result "GB", which is really GiB: 931.32 GiB.</p>
+        </details>
+        <details>
+          <summary>Why is this more accurate than other converters?</summary>
+          <p>Every factor and every value you type is kept as an exact fraction, so 0.1 + 0.2 really is 0.3 and 1 inch is exactly 2.54 cm. Rounding happens once, when the answer is shown, to the precision you choose.</p>
+        </details>
+        <details>
+          <summary>Is anything sent to a server?</summary>
+          <p>No. The page has no trackers and makes no network requests. Your last conversion and settings are kept in this browser's local storage only.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="privacy">
+        <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
+        <span>Everything runs in your browser. No tracking, no network requests.</span>
+      </p>
+      <p>
+        Built by <a href="https://www.asimsaleem.dev">Asim Saleem</a>
+        &middot; <a href="https://github.com/asimcreative/unit-converter">Source on GitHub</a>
+      </p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script>
+    if (location.protocol === 'file:') document.getElementById('file-banner').hidden = false;
+  </script>
+</body>
+</html>
