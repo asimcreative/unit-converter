@@ -175,7 +175,7 @@ function renderMarla() {
   if (!custom && preset) {
     ui.marlaDetail.textContent = preset.detail;
   } else if (preset) {
-    ui.marlaDetail.textContent = `Still using ${preset.sqft} sq ft until you enter a size between 100 and 1000.`;
+    ui.marlaDetail.textContent = `Still using ${preset.sqft} sq ft until you enter a valid size.`;
   } else {
     const kanal = mul(toRational(state.marla), toRational(20));
     ui.marlaDetail.textContent = `Using ${state.marla} sq ft per marla, so 1 kanal is ${formatRational(kanal, { group: true }).text} sq ft.`;
