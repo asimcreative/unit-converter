@@ -1,0 +1,34 @@
+{
+  "name": "unit-converter",
+  "version": "1.0.0",
+  "description": "Exact unit converter for length, weight, temperature, area, volume, speed, data and time, with Pakistani land units (marla, kanal, acre) and gold and grain weights (tola, masha, ratti, maund). Runs entirely in the browser.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "unit converter",
+    "marla to square feet",
+    "kanal converter",
+    "tola to gram",
+    "maund to kg",
+    "temperature converter",
+    "data size converter",
+    "pakistan"
+  ],
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "license": "MIT",
+  "homepage": "https://asimcreative.github.io/unit-converter/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asimcreative/unit-converter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/asimcreative/unit-converter/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
