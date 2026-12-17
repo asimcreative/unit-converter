@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Unit Converter: marla, kanal, tola, maund, length, weight and temperature</title>
-  <meta name="description" content="Free online unit converter with exact results: length, weight, temperature, area, volume, speed, data and time, plus Pakistani land units (marla, kanal, acre) and gold weights (tola, masha, ratti, maund). Works offline.">
+  <title>Unit Converter: Marla to Sq Ft, Kanal to Acre, Tola to Gram</title>
+  <meta name="description" content="Free online unit converter with exact answers: marla to square feet, kanal to acre, tola to grams, °F to °C, kg to lb, GB to GiB and more. Works offline.">
   <meta name="author" content="Muhammad Asim Saleem">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#030807" media="(prefers-color-scheme: dark)">
@@ -14,25 +14,98 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Unit Converter by Asim Saleem">
-  <meta property="og:title" content="Unit Converter: marla, kanal, tola, maund and everyday units">
-  <meta property="og:description" content="Exact conversions for length, weight, temperature, area, volume, speed, data and time, with Pakistani land and gold units. Runs in your browser.">
+  <meta property="og:title" content="Unit Converter: marla to square feet, kanal to acre, tola to grams">
+  <meta property="og:description" content="Free, exact unit converter for length, weight, temperature, area, volume, speed, data and time, with Pakistani land and gold units. Runs in your browser.">
   <meta property="og:url" content="https://asimcreative.github.io/unit-converter/">
+  <meta property="og:image" content="https://asimcreative.github.io/unit-converter/docs/screenshot.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Unit Converter showing 1 kanal converted to square feet, with the value in every area unit">
   <meta property="og:locale" content="en_US">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Unit Converter: marla, kanal, tola, maund and everyday units">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Unit Converter: marla to square feet, kanal to acre, tola to grams">
   <meta name="twitter:description" content="Exact conversions with Pakistani land units and gold weights. Works offline; nothing leaves your browser.">
+  <meta name="twitter:image" content="https://asimcreative.github.io/unit-converter/docs/screenshot.png">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": "Unit Converter",
+    "alternateName": "Marla, kanal and tola converter",
     "url": "https://asimcreative.github.io/unit-converter/",
+    "description": "Free online unit converter with exact answers for length, weight, temperature, area, volume, speed, data and time, plus Pakistani land units (marla, kanal, gaz, acre) and gold and grain weights (tola, masha, ratti, seer, maund).",
     "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Any",
+    "operatingSystem": "Any (web browser)",
+    "browserRequirements": "Requires JavaScript",
     "isAccessibleForFree": true,
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "PKR" },
-    "author": { "@type": "Person", "name": "Muhammad Asim Saleem", "url": "https://www.asimsaleem.dev" }
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "image": "https://asimcreative.github.io/unit-converter/docs/screenshot.png",
+    "codeRepository": "https://github.com/asimcreative/unit-converter",
+    "license": "https://opensource.org/licenses/MIT",
+    "author": {
+      "@type": "Person",
+      "name": "Muhammad Asim Saleem",
+      "url": "https://www.asimsaleem.dev",
+      "sameAs": ["https://github.com/asimcreative", "https://www.linkedin.com/in/asimcreative"]
+    }
+  }
+  </script>
+
+  <script type="application/ld+json" id="faq-jsonld">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How many square feet are in 1 marla?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "272.25 sq ft with the traditional revenue marla, 250 sq ft in some housing societies and 225 sq ft in Lahore (LDA). Choose the size that matches your area under Marla size."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many marla make 1 kanal, and how many kanal make 1 acre?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "1 kanal is 20 marla everywhere. 8 kanal make exactly 1 acre (43,560 sq ft) only with the 272.25 sq ft marla; with a 225 sq ft marla, 1 acre is 9.68 kanal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How many grams are in 1 tola of gold?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "11.6638038 grams. 10 tola is 116.638038 grams, and 1 troy ounce is exactly 8/3 of a tola (about 2.667 tola)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I convert Fahrenheit to Celsius?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Subtract 32 and multiply by 5/9: °C = (°F − 32) × 5/9, so 98.6 °F is 37 °C. The converter shows the formula for every temperature pair and also handles Kelvin, Rankine and Réaumur."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does my 1 TB drive show 931 GB?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Drive makers count 1 TB as 1,000,000,000,000 bytes. Windows divides by 1,024 three times and labels the result \"GB\", which is really GiB: 931.32 GiB."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is this unit converter free, and does it work offline?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, it is free and open source under the MIT License. It makes no network requests, so once the page has loaded it keeps working without an internet connection, and nothing you type leaves your browser."
+        }
+      }
+    ]
   }
   </script>
 
@@ -99,10 +172,10 @@
   <main id="main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Free and open source</p>
-      <h1 id="hero-title">Unit converter with <span class="accent">exact answers</span></h1>
+      <h1 id="hero-title">Unit converter: marla to square feet, tola to grams <span class="accent">and 130+ units</span></h1>
       <p class="lede">
-        Length, weight, temperature, area, volume, speed, data and time, plus the units people in Pakistan actually use:
-        marla, kanal, gaz and acre for land, tola, masha and ratti for gold, seer and maund for grain.
+        Unit Converter is a free, open-source online unit converter that gives exact answers for length, weight, temperature, area, volume, speed, data and time,
+        plus the units people in Pakistan actually use: marla, kanal, gaz and acre for land, tola, masha and ratti for gold, seer and maund for grain.
       </p>
       <ul class="chips" aria-label="Highlights">
         <li><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg> Exact fractions, no rounding drift</li>
@@ -222,10 +295,8 @@
           </table>
         </div>
       </section>
-    </div>
 
-    <div class="wrap info">
-      <section class="panel" aria-labelledby="land-title">
+      <section class="panel land" aria-labelledby="land-title">
         <h2 id="land-title">Marla, kanal and acre in Pakistan</h2>
         <p>
           A <strong>kanal is always 20 marla</strong>, but the size of a marla depends on where and when the land was laid out.
@@ -248,7 +319,7 @@
         </p>
       </section>
 
-      <section class="panel" aria-labelledby="gold-title">
+      <section class="panel gold" aria-labelledby="gold-title">
         <h2 id="gold-title">Tola, masha, ratti, seer and maund</h2>
         <div class="table-wrap">
           <table class="ref">
@@ -268,7 +339,9 @@
           per 40 kg maund.
         </p>
       </section>
+    </div>
 
+    <div class="wrap info">
       <section class="panel" aria-labelledby="how-title">
         <h2 id="how-title">How to use</h2>
         <ol class="steps">
@@ -288,34 +361,54 @@
         </table>
       </section>
 
-      <section class="panel faq" aria-labelledby="faq-title">
-        <h2 id="faq-title">Questions</h2>
-        <details>
-          <summary>How many square feet are in 1 marla?</summary>
-          <p>272.25 sq ft with the traditional revenue marla, 250 sq ft in some housing societies and 225 sq ft in Lahore (LDA). Choose the size that matches your area.</p>
-        </details>
-        <details>
-          <summary>How many marla make 1 kanal, and kanal make 1 acre?</summary>
-          <p>1 kanal is 20 marla everywhere. 8 kanal make exactly 1 acre (43,560 sq ft) only with the 272.25 sq ft marla; with a 225 sq ft marla, 1 acre is 9.68 kanal.</p>
-        </details>
-        <details>
-          <summary>How many grams are in 1 tola of gold?</summary>
-          <p>11.6638038 grams. 10 tola is 116.638038 grams, and 1 troy ounce is exactly 8/3 of a tola (about 2.667 tola).</p>
-        </details>
-        <details>
-          <summary>Why does my 1 TB drive show 931 GB?</summary>
-          <p>Drive makers count 1 TB as 1,000,000,000,000 bytes. Windows divides by 1,024 three times and labels the result "GB", which is really GiB: 931.32 GiB.</p>
-        </details>
-        <details>
-          <summary>Why is this more accurate than other converters?</summary>
-          <p>Every factor and every value you type is kept as an exact fraction, so 0.1 + 0.2 really is 0.3 and 1 inch is exactly 2.54 cm. Rounding happens once, when the answer is shown, to the precision you choose.</p>
-        </details>
-        <details>
-          <summary>Is anything sent to a server?</summary>
-          <p>No. The page has no trackers and makes no network requests. Your last conversion and settings are kept in this browser's local storage only.</p>
-        </details>
+      <section class="panel" aria-labelledby="about-title">
+        <h2 id="about-title">About this tool</h2>
+        <p>
+          Unit Converter is a free, open-source unit converter built by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>.
+          It covers 136 units in nine categories, including marla, kanal, gaz and acre for land and tola, masha, ratti, seer and maund for gold and grain.
+        </p>
+        <p>
+          Every unit factor and every value you type is kept as an exact fraction, so 1 inch is exactly 2.54 cm and converting there and back returns what you typed.
+          The answer is rounded once, when it is shown, and the result line says whether it is exact (<strong>=</strong>) or rounded (<strong>≈</strong>).
+        </p>
+        <p>
+          It is a single static page with no server, no tracking and no network requests. The source code is on
+          <a href="https://github.com/asimcreative/unit-converter">GitHub</a> under the MIT License.
+        </p>
       </section>
     </div>
+
+    <section class="wrap faq-section" aria-labelledby="faq-title">
+      <div class="panel faq">
+        <h2 id="faq-title">Frequently asked questions</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3>How many square feet are in 1 marla?</h3>
+            <p>272.25 sq ft with the traditional revenue marla, 250 sq ft in some housing societies and 225 sq ft in Lahore (LDA). Choose the size that matches your area under <em>Marla size</em>.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How many marla make 1 kanal, and how many kanal make 1 acre?</h3>
+            <p>1 kanal is 20 marla everywhere. 8 kanal make exactly 1 acre (43,560 sq ft) only with the 272.25 sq ft marla; with a 225 sq ft marla, 1 acre is 9.68 kanal.</p>
+          </div>
+          <div class="faq-item">
+            <h3>How many grams are in 1 tola of gold?</h3>
+            <p>11.6638038 grams. 10 tola is 116.638038 grams, and 1 troy ounce is exactly 8/3 of a tola (about 2.667 tola).</p>
+          </div>
+          <div class="faq-item">
+            <h3>How do I convert Fahrenheit to Celsius?</h3>
+            <p>Subtract 32 and multiply by 5/9: °C = (°F − 32) × 5/9, so 98.6 °F is 37 °C. The converter shows the formula for every temperature pair and also handles Kelvin, Rankine and Réaumur.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Why does my 1 TB drive show 931 GB?</h3>
+            <p>Drive makers count 1 TB as 1,000,000,000,000 bytes. Windows divides by 1,024 three times and labels the result "GB", which is really GiB: 931.32 GiB.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Is this unit converter free, and does it work offline?</h3>
+            <p>Yes, it is free and open source under the MIT License. It makes no network requests, so once the page has loaded it keeps working without an internet connection, and nothing you type leaves your browser.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
