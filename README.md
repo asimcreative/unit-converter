@@ -4,7 +4,7 @@ Free online unit converter with exact answers for length, weight, temperature, a
 
 **Live demo:** https://asimcreative.github.io/unit-converter/
 
-![License: MIT](https://img.shields.io/badge/license-MIT-00a67d) ![No build step](https://img.shields.io/badge/build-none-00a67d) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-00a67d) ![Units: 130+](https://img.shields.io/badge/units-130%2B-00a67d) ![Works offline](https://img.shields.io/badge/works-offline-00a67d)
+[![CI](https://github.com/asimcreative/unit-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/unit-converter/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-00a67d) ![No build step](https://img.shields.io/badge/build-none-00a67d) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-00a67d) ![Units: 130+](https://img.shields.io/badge/units-130%2B-00a67d) ![Works offline](https://img.shields.io/badge/works-offline-00a67d)
 
 ## Features
 
