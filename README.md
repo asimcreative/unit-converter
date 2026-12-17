@@ -1,10 +1,14 @@
-# Unit Converter: marla, kanal, tola, maund and everyday units
+# Unit Converter: free online unit converter with marla, kanal and tola
 
-Free online unit converter with exact answers for length, weight, temperature, area, volume, speed, data and time, plus the units used in Pakistan: **marla, kanal, gaz and acre** for land, **tola, masha and ratti** for gold, and **seer and maund** for grain. Convert marla to square feet, kanal to acre, tola to grams or °F to °C in a single static page that runs entirely in your browser.
+Unit Converter is a free, open-source online unit converter that gives exact answers for length, weight, temperature, area, volume, speed, data and time, including the units used in Pakistan: **marla, kanal, gaz and acre** for land, **tola, masha and ratti** for gold and **seer and maund** for grain. Convert marla to square feet, kanal to acre, tola to grams or °F to °C in a single static page that runs entirely in your browser. Built by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
 
 **Live demo:** https://asimcreative.github.io/unit-converter/
 
+**Run locally:** `git clone https://github.com/asimcreative/unit-converter.git && cd unit-converter && npx serve .`
+
 [![CI](https://github.com/asimcreative/unit-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/unit-converter/actions/workflows/ci.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-00a67d) ![No build step](https://img.shields.io/badge/build-none-00a67d) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-00a67d) ![Units: 130+](https://img.shields.io/badge/units-130%2B-00a67d) ![Works offline](https://img.shields.io/badge/works-offline-00a67d)
+
+![Unit Converter converting 1 kanal to 5,445 square feet, with the marla size picker and the value in every area unit](docs/screenshot.png)
 
 ## Features
 
@@ -127,17 +131,33 @@ tests/                node:test suites
 
 ## FAQ
 
-**How many square feet are in 1 marla?** 272.25 sq ft with the traditional revenue marla, 250 sq ft in some housing societies and 225 sq ft in Lahore (LDA). Pick the one that matches your area.
+### How many square feet are in 1 marla?
 
-**How many kanal are in an acre?** 8 kanal with the 272.25 sq ft marla. With a 225 sq ft marla an acre is 9.68 kanal.
+272.25 sq ft with the traditional revenue marla, 250 sq ft in some housing societies and 225 sq ft in Lahore (LDA). Pick the marla size that matches your area in the converter.
 
-**How many grams are in 1 tola of gold?** 11.6638038 g. A 10 tola bar is 116.638038 g, and a troy ounce is exactly 8/3 tola.
+### How many marla make 1 kanal, and how many kanal make 1 acre?
 
-**Why does my 1 TB drive show 931 GB in Windows?** Drive makers use 1 TB = 10¹² bytes; Windows divides by 1,024 and labels the result GB. 1 TB is 931.32 GiB.
+1 kanal is always 20 marla. 8 kanal make exactly 1 acre (43,560 sq ft) only with the 272.25 sq ft marla; with a 225 sq ft marla an acre is 9.68 kanal.
 
-**How are month and year defined?** As Gregorian calendar averages: a year of 365.2425 days and a month of one twelfth of that. A 365-day year and the Julian year (365.25 days) are listed too.
+### How many grams are in 1 tola of gold?
 
-**Does it send my data anywhere?** No. There are no trackers or network requests; only your settings are kept in this browser.
+11.6638038 g. A 10 tola bar is 116.638038 g, and a troy ounce is exactly 8/3 tola.
+
+### How do I convert Fahrenheit to Celsius?
+
+°C = (°F − 32) × 5/9, so 98.6 °F is 37 °C. The converter shows the formula for every temperature pair and also handles Kelvin, Rankine and Réaumur.
+
+### Why does my 1 TB drive show 931 GB in Windows?
+
+Drive makers use 1 TB = 10¹² bytes; Windows divides by 1,024 and labels the result GB. 1 TB is 931.32 GiB.
+
+### How are month and year defined?
+
+As Gregorian calendar averages: a year of 365.2425 days and a month of one twelfth of that. A 365-day year and the Julian year (365.25 days) are listed too.
+
+### Is it free, and does it work offline?
+
+Yes. It is MIT licensed, makes no network requests and has no trackers, so once the page has loaded it works without a connection. Only your settings are kept, in this browser.
 
 ## License
 
