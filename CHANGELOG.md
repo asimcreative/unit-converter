@@ -1,30 +1,20 @@
 # Changelog
 
-All notable changes to this project are documented here. The format follows
-[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
-[Semantic Versioning](https://semver.org/).
+All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
 ## 1.0.0 - 2026-12-16
 
 ### Added
 
-- Nine categories with 130+ units: length, weight, temperature, area,
-  volume, speed, data, time, and gold & grain.
-- Exact conversions with `BigInt` fractions; results are rounded once, when
-  shown, and marked `=` (exact) or `≈` (rounded).
-- Pakistani land units: marla, kanal, sarsai, murabba, acre (killa) and
-  square yard (gaz), with a choice of 272.25, 250 or 225 sq ft marla or a
-  custom size, and a note on regional differences.
-- Gold and grain weights: tola, masha, ratti, seer, pao, chatak, the
-  traditional 40 seer maund and the 40 kg trade maund.
-- Temperature in Celsius, Fahrenheit, Kelvin, Rankine and Réaumur with
-  readable formulas and a below-absolute-zero warning.
-- Unit search by name, symbol or alias, and quick questions such as
-  `10 tola to g` or `1 kanal in sq ft`.
+- Nine categories with 130+ units: length, weight, temperature, area, volume, speed, data, time, and gold & grain.
+- Exact conversions with `BigInt` fractions; results are rounded once, when shown, and marked `=` (exact) or `≈` (rounded).
+- Pakistani land units: marla, kanal, sarsai, murabba, acre (killa) and square yard (gaz), with a choice of 272.25, 250 or 225 sq ft marla or a custom size, and a note on regional differences.
+- Gold and grain weights: tola, masha, ratti, seer, pao, chatak, the traditional 40 seer maund and the 40 kg trade maund.
+- Temperature in Celsius, Fahrenheit, Kelvin, Rankine and Réaumur with readable formulas and a below-absolute-zero warning.
+- Unit search by name, symbol or alias, and quick questions such as `10 tola to g` or `1 kanal in sq ft`.
 - Input with grouping, scientific notation, fractions and mixed numbers.
 - Precision in significant digits or decimal places, thousands grouping.
 - Table of the value in every unit of the category, with per-row copy.
 - Swap, copy, share links, keyboard shortcuts and saved settings.
-- Dark and light themes, responsive layout down to 360px, accessible
-  combobox search, high contrast and reduced motion support.
+- Dark and light themes, responsive layout down to 360px, accessible combobox search, high contrast and reduced motion support.
 - `node:test` suites for every unit, conversion, parser and helper.

@@ -127,23 +127,17 @@ tests/                node:test suites
 
 ## FAQ
 
-**How many square feet are in 1 marla?**
-272.25 sq ft with the traditional revenue marla, 250 sq ft in some housing societies and 225 sq ft in Lahore (LDA). Pick the one that matches your area.
+**How many square feet are in 1 marla?** 272.25 sq ft with the traditional revenue marla, 250 sq ft in some housing societies and 225 sq ft in Lahore (LDA). Pick the one that matches your area.
 
-**How many kanal are in an acre?**
-8 kanal with the 272.25 sq ft marla. With a 225 sq ft marla an acre is 9.68 kanal.
+**How many kanal are in an acre?** 8 kanal with the 272.25 sq ft marla. With a 225 sq ft marla an acre is 9.68 kanal.
 
-**How many grams are in 1 tola of gold?**
-11.6638038 g. A 10 tola bar is 116.638038 g, and a troy ounce is exactly 8/3 tola.
+**How many grams are in 1 tola of gold?** 11.6638038 g. A 10 tola bar is 116.638038 g, and a troy ounce is exactly 8/3 tola.
 
-**Why does my 1 TB drive show 931 GB in Windows?**
-Drive makers use 1 TB = 10¹² bytes; Windows divides by 1,024 and labels the result GB. 1 TB is 931.32 GiB.
+**Why does my 1 TB drive show 931 GB in Windows?** Drive makers use 1 TB = 10¹² bytes; Windows divides by 1,024 and labels the result GB. 1 TB is 931.32 GiB.
 
-**How are month and year defined?**
-As Gregorian calendar averages: a year of 365.2425 days and a month of one twelfth of that. A 365-day year and the Julian year (365.25 days) are listed too.
+**How are month and year defined?** As Gregorian calendar averages: a year of 365.2425 days and a month of one twelfth of that. A 365-day year and the Julian year (365.25 days) are listed too.
 
-**Does it send my data anywhere?**
-No. There are no trackers or network requests; only your settings are kept in this browser.
+**Does it send my data anywhere?** No. There are no trackers or network requests; only your settings are kept in this browser.
 
 ## License
 
