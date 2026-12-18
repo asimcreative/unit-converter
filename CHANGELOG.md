@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- `toNumber()` in `js/lib/rational.js` no longer returns 0 for small values whose numerator or denominator is too large for a double, such as (10^300 + 1) / 10^350, which is about 1e-50. It now scales by the size of the two parts instead of a fixed 40 digits.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added
