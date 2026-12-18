@@ -159,4 +159,20 @@ describe('toNumber', () => {
     const huge = rational(10n ** 400n + 1n, 10n ** 399n);
     assert.ok(Math.abs(toNumber(huge) - 10) < 1e-12);
   });
+
+  it('keeps small values whose parts are too large for a double', () => {
+    // Numerator fits in a double, denominator does not.
+    const small = rational(10n ** 300n + 1n, 10n ** 350n);
+    assert.ok(Math.abs(toNumber(small) / 1e-50 - 1) < 1e-12);
+    assert.ok(Math.abs(toNumber(neg(small)) / -1e-50 - 1) < 1e-12);
+    // Both parts too large.
+    const tiny = rational(3n * 10n ** 400n + 1n, 10n ** 700n);
+    assert.ok(Math.abs(toNumber(tiny) / 3e-300 - 1) < 1e-12);
+  });
+
+  it('handles results beyond the range of a double', () => {
+    assert.equal(toNumber(rational(1n, 10n ** 400n)), 0);
+    assert.equal(toNumber(rational(10n ** 400n)), Infinity);
+    assert.equal(toNumber(rational(-(10n ** 400n))), -Infinity);
+  });
 });

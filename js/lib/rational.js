@@ -191,11 +191,16 @@ export function isTerminating(a) {
  * @param {Rational} a
  */
 export function toNumber(a) {
-  const n = Number(a.n);
-  const d = Number(a.d);
-  if (Number.isFinite(n) && Number.isFinite(d)) return n / d;
-  // Very large parts: scale through a string with plenty of digits.
+  const top = Number(a.n);
+  const bottom = Number(a.d);
+  if (Number.isFinite(top) && Number.isFinite(bottom)) return top / bottom;
+  // Very large parts: divide to about 20 significant digits, scaled by the
+  // difference in length of the two parts, and let Number() place the
+  // decimal point. A fixed scale would turn small values such as
+  // (10^300 + 1) / 10^350, about 1e-50, into 0.
   const sign = a.n < 0n ? '-' : '';
-  const digits = ((a.n < 0n ? -a.n : a.n) * 10n ** 40n) / a.d;
-  return Number(`${sign}${digits}e-40`);
+  const n = a.n < 0n ? -a.n : a.n;
+  const shift = 20 + a.d.toString().length - n.toString().length;
+  const digits = shift >= 0 ? (n * 10n ** BigInt(shift)) / a.d : n / (a.d * 10n ** BigInt(-shift));
+  return Number(`${sign}${digits}e${-shift}`);
 }
