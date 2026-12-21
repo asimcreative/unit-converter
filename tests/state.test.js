@@ -152,6 +152,14 @@ describe('share links', () => {
     assert.equal(restored.marla, '225');
   });
 
+  it('opens a link without a marla size with the default, not the last size used', () => {
+    const sent = normalizeState({ category: 'area', from: 'marla', to: 'ft2', value: '10' });
+    const visitor = normalizeState({ marla: '225' });
+    assert.equal(applyHash(stateToHash(sent), visitor).marla, '272.25');
+    // Links to other categories do not touch the saved size.
+    assert.equal(applyHash('#c=length&f=m&t=ft&v=1', visitor).marla, '225');
+  });
+
   it('leaves the default marla out of the link', () => {
     assert.equal(stateToHash(normalizeState({ category: 'area', from: 'marla', to: 'ft2', value: '5' })), '#c=area&f=marla&t=ft2&v=5');
   });

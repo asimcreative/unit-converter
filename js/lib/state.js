@@ -167,12 +167,15 @@ export function applyHash(hash, state) {
   const params = new URLSearchParams(text);
   const category = params.get('c');
   if (!category || !CATEGORY_IDS.includes(category)) return state;
+  // stateToHash() leaves the default marla out, so an area link without one
+  // means the default, not whatever size this visitor used last.
+  const marla = params.get('marla') ?? (category === 'area' ? DEFAULT_MARLA : state.marla);
   return normalizeState({
     ...state,
     category,
     from: params.get('f'),
     to: params.get('t'),
     value: params.get('v') ?? state.value,
-    marla: params.get('marla') ?? state.marla,
+    marla,
   });
 }
