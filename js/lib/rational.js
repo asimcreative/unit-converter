@@ -72,6 +72,7 @@ export function parseDecimal(text) {
  * Parses what a person types into the value box. Accepts:
  * - decimals and scientific notation: 12, -0.5, 1.5e3, 2E-4
  * - thousands separators and spaces: 1,234,567.8 or 1 234 567.8 or 1_000
+ * - lakh and crore grouping: 12,34,567.8
  * - Unicode minus (U+2212) and a leading plus
  * - simple fractions and mixed numbers: 3/4, 1 1/2, -2 3/8
  *
@@ -93,7 +94,7 @@ export function parseNumber(input) {
   }
 
   // Grouping: commas, underscores, spaces and thin spaces between digits.
-  if (/^[+-]?\d{1,3}(,\d{3})+(\.\d*)?(e[+-]?\d+)?$/i.test(text)) {
+  if (/^[+-]?(\d{1,3}(,\d{3})+|\d{1,2}(,\d{2})+,\d{3})(\.\d*)?(e[+-]?\d+)?$/i.test(text)) {
     text = text.replace(/,/g, '');
   }
   text = text.replace(/(\d)[_\s   ]+(?=\d)/g, '$1');

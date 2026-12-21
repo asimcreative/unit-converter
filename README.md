@@ -19,7 +19,7 @@ Unit Converter is a free, open-source online unit converter that gives exact ans
 - **Gold and grain weights:** tola (11.6638038 g), masha, ratti, seer, pao, chatak, traditional maund (40 seer) and the 40 kg trade maund, alongside grams, troy ounces, grains and carats.
 - **Temperature done right:** Celsius, Fahrenheit, Kelvin, Rankine and Réaumur with offsets, the formula shown in plain words (`°C = (°F − 32) × 5/9`), and a warning below absolute zero.
 - **Search and quick questions:** type a unit name, symbol or alias (`gaz`, `killa`, `kmph`, `cc`), or a whole question such as `10 tola to g`, `1 kanal in sq ft`, `98.6 F to C` or `1 1/2 cups to ml`, and press Enter.
-- **Flexible input:** decimals, `1,234,567.8`, `1 234 567`, scientific notation (`2.5e6`), fractions (`3/4`) and mixed numbers (`1 1/2`).
+- **Flexible input:** decimals, `1,234,567.8`, `1 234 567`, lakh and crore grouping (`12,34,567`), scientific notation (`2.5e6`), fractions (`3/4`) and mixed numbers (`1 1/2`).
 - **Precision control:** significant digits (1 to 30) or decimal places (0 to 30), with optional thousands grouping.
 - **Every unit at once:** a table lists the value in every unit of the category, with a copy button per row. Press a unit name to make it the target.
 - **Swap, copy and share:** swap units, copy the result, or copy a link that opens the same conversion (`#c=area&f=kanal&t=ft2&v=1`).
