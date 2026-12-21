@@ -62,6 +62,9 @@ describe('parseNumber', () => {
   const cases = [
     ['  42  ', '42/1'],
     ['1,234,567.5', '2469135/2'],
+    ['1,00,000', '100000/1'],
+    ['12,34,567.5', '2469135/2'],
+    ['-1,00,00,000', '-10000000/1'],
     ['1 234 567', '1234567/1'],
     ['1_000_000', '1000000/1'],
     ['−5', '-5/1'],
@@ -76,7 +79,7 @@ describe('parseNumber', () => {
   }
 
   it('rejects empty, malformed and non-string input', () => {
-    for (const text of ['', '   ', '1/0', '12,34', '1,2345', 'ten', '1 2 3/', '--1']) {
+    for (const text of ['', '   ', '1/0', '12,34', '1,2345', '1,00,00', '123,45,678', '1,234,56,789', 'ten', '1 2 3/', '--1']) {
       assert.equal(parseNumber(text), null, text);
     }
     assert.equal(parseNumber(/** @type {any} */ (12)), null);
