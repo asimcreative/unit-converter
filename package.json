@@ -1,6 +1,6 @@
 {
   "name": "unit-converter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Exact unit converter for length, weight, temperature, area, volume, speed, data and time, with Pakistani land units (marla, kanal, acre) and gold and grain weights (tola, masha, ratti, maund). Runs entirely in the browser.",
   "type": "module",
   "private": true,
