@@ -6,6 +6,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Fixed
 
+- A shared area link made with the default 272.25 sq ft marla opened with the visitor's own saved marla size, so "10 marla" could show 2,250 sq ft instead of the 2,722.5 the sender saw. A link without `marla=` now always means the default size.
 - `toNumber()` in `js/lib/rational.js` no longer returns 0 for small values whose numerator or denominator is too large for a double, such as (10^300 + 1) / 10^350, which is about 1e-50. It now scales by the size of the two parts instead of a fixed 40 digits.
 
 ## 1.0.0 - 2026-12-16
